@@ -2,7 +2,7 @@
 
 Configuracion personal de Vim 9.1 orientada al desarrollo de software y escritura tecnica.
 
-El objetivo es disponer de un entorno de desarrollo ligero, potente y portable, que pueda instalarse facilmente en cualquier equipo Linux.
+El objetivo es disponer de un entorno de desarrollo ligero, potente y portable, que pueda instalarse facilmente en cualquier equipo con GNU/Linux.
 
 ## Caracteristicas
 
@@ -69,7 +69,7 @@ vim-dev-environment/
 
 ## Requisitos
 
-- Linux.
+- GNU/Linux.
 - Vim 9.1 o superior.
 - Git.
 - Node.js y npm.
@@ -91,7 +91,7 @@ Herramientas adicionales segun el lenguaje:
 ### 1. Clonar el repositorio
 
 ```bash
-git clone https://github.com/USUARIO/vim-dev-environment.git
+git clone https://github.com/hackdevmariana/vim-dev-environment.git
 ```
 
 ### 2. Entrar en el directorio
@@ -255,7 +255,7 @@ Este proyecto busca mantener un entorno de desarrollo:
 
 - Ligero y rapido.
 - Basado en terminal.
-- Portable entre equipos Linux.
+- Portable entre equipos con GNU/Linux.
 - Compatible con Vim clasico.
 - Adaptado a diferentes lenguajes de programacion.
 - Facil de mantener y ampliar.
