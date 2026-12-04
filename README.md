@@ -202,18 +202,30 @@ Estas configuraciones permiten establecer reglas particulares de indentacion, fo
 
 ## Documentacion
 
-La documentacion completa esta organizada en los siguientes documentos:
+La documentacion esta disponible en ingles y espanol.
 
-| Documento | Descripcion |
-|---|---|
-| [INSTALLATION.md](doc/INSTALLATION.md) | Instalacion en nuevos equipos |
-| [PLUGINS.md](doc/PLUGINS.md) | Documentacion y comandos de los plugins |
-| [KEYBOARD-SHORTCUTS.md](doc/KEYBOARD-SHORTCUTS.md) | Atajos de teclado |
-| [VIM-CHEATSHEET.md](doc/VIM-CHEATSHEET.md) | Chuleta general de Vim |
-| [MARKDOWN.md](doc/MARKDOWN.md) | Edicion y escritura en Markdown |
-| [GIT.md](doc/GIT.md) | Integracion con Git |
-| [LSP.md](doc/LSP.md) | Autocompletado y servidores de lenguaje |
-| [TROUBLESHOOTING.md](doc/TROUBLESHOOTING.md) | Problemas frecuentes y soluciones |
+### English
+
+- [Installation](doc/INSTALLATION.md)
+- [Plugins](doc/PLUGINS.md)
+- [Keyboard Shortcuts](doc/KEYBOARD-SHORTCUTS.md)
+- [Vim Cheatsheet](doc/VIM-CHEATSHEET.md)
+- [Markdown](doc/MARKDOWN.md)
+- [Git](doc/GIT.md)
+- [LSP](doc/LSP.md)
+- [Troubleshooting](doc/TROUBLESHOOTING.md)
+
+### Espanol
+
+- [Instalacion](doc-es/INSTALLATION.md)
+- [Plugins](doc-es/PLUGINS.md)
+- [Atajos de teclado](doc-es/KEYBOARD-SHORTCUTS.md)
+- [Chuleta de Vim](doc-es/VIM-CHEATSHEET.md)
+- [Markdown](doc-es/MARKDOWN.md)
+- [Git](doc-es/GIT.md)
+- [LSP](doc-es/LSP.md)
+- [Resolucion de problemas](doc-es/TROUBLESHOOTING.md)
+
 
 ## Mantenimiento
 
@@ -278,3 +290,4 @@ Los cambios importantes se documentaran mediante commits y nuevas versiones.
 ## Licencia
 
 MIT License.
+
