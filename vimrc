@@ -179,26 +179,20 @@ call plug#end()
 " CONFIGURACIÓN NERDTREE
 " ==============================================================================
 
-" Ancho del explorador
-let g:NERDTreeWinSize = 30
-
-" Ocultar archivos de ayuda
-let NERDTreeMinimalUI = 1
-
-" Mostrar archivos ocultos
+let g:NERDTreeWinSize = 20
+let g:NERDTreeMinimalUI = 1
 let g:NERDTreeShowHidden = 1
-
-" No mostrar archivos swap
 let g:NERDTreeIgnore = ['\.swp$', '\.bak$']
 
-" Abrir NERDTree automáticamente al iniciar Vim
-autocmd VimEnter * NERDTree
+" Abrir NERDTree al iniciar Vim
+autocmd VimEnter * NERDTree | wincmd p
 
-" Si no quedan archivos abiertos, cerrar Vim al cerrar NERDTree
+" Cerrar Vim si NERDTree es la única ventana
 autocmd bufenter * if winnr('$') == 1 && exists('b:NERDTree') && b:NERDTree.isTabTree() | quit | endif
 
 " Atajo para mostrar/ocultar
 nnoremap <F2> :NERDTreeToggle<CR>
+
 
 " ==============================================================================
 " RATÓN Y PORTAPAPELES DEL SISTEMA
