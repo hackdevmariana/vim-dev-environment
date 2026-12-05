@@ -131,7 +131,7 @@ nmap <leader>f <Plug>(coc-format)
 
 " TERMINAL
 nnoremap <leader>t :terminal<CR>
-nnoremap <leader>T :botright 15split | terminal<CR>
+" nnoremap <leader>T :botright 15split | terminal<CR>
 
 " MARKDOWN
 let g:vim_markdown_folding_disabled = 0
@@ -179,13 +179,16 @@ call plug#end()
 " CONFIGURACIÓN NERDTREE
 " ==============================================================================
 
-let g:NERDTreeWinSize = 20
+let g:NERDTreeWinSize = 18
 let g:NERDTreeMinimalUI = 1
 let g:NERDTreeShowHidden = 1
 let g:NERDTreeIgnore = ['\.swp$', '\.bak$']
 
 " Abrir NERDTree al iniciar Vim
-autocmd VimEnter * NERDTree | wincmd p
+augroup NERDTreeConfig
+    autocmd!
+    autocmd VimEnter * NERDTree | wincmd p
+augroup END
 
 " Cerrar Vim si NERDTree es la única ventana
 autocmd bufenter * if winnr('$') == 1 && exists('b:NERDTree') && b:NERDTree.isTabTree() | quit | endif
@@ -200,13 +203,15 @@ nnoremap <F2> :NERDTreeToggle<CR>
 
 set mouse=a
 
-" Copiar selección visual al portapapeles
+" PORTAPAPELES DEL SISTEMA
+
 if executable('xclip')
     vnoremap <leader>y :'<,'>w !xclip -selection clipboard<CR><CR>
-    nnoremap <leader>p :r !xclip -selection clipboard -o<CR>
+    nnoremap <leader>Y :r !xclip -selection clipboard -o<CR>
 elseif executable('wl-copy') && executable('wl-paste')
     vnoremap <leader>y :'<,'>w !wl-copy<CR><CR>
-    nnoremap <leader>p :r !wl-paste<CR>
+    nnoremap <leader>Y :r !wl-paste<CR>
 endif
+
 
 
